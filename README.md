@@ -2,7 +2,7 @@
 
 Projeto final da disciplina de Desenvolvimento Web (Análise e Desenvolvimento de Sistemas, UniCEUB). Portfólio pessoal responsivo em tema escuro (azul e preto), com apresentação, projetos, tecnologias e formulário de contato com validação em JavaScript e envio por WhatsApp e e-mail.
 
-**Site publicado (GitHub Pages):** https://martinsdm08.github.io/dev-web-2026/
+**Site publicado (GitHub Pages):** (https://martinsdm08.github.io/portifolioHUB/)
 
 ## Tecnologias usadas
 
